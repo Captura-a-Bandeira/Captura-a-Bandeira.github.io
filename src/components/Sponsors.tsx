@@ -56,7 +56,6 @@ const Sponsors: React.FC = () => {
 
             .sponsor-item-logo {
               border-radius: 15px; 
-              border: solid 1px var(--accent-color);
               width: 220px;
               background: var(--bg-primary);
             }
