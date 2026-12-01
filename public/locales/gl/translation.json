@@ -4,6 +4,7 @@
         "agenda": "Programa",
         "inscriptions": "Inscricións",
         "gallery": "Galería",
+        "sponsors": "Patrocinadores",
         "faq": "FAQ" 
     },
     "hero": {
@@ -57,7 +58,11 @@
         "contact2": "ou escríbenos por instagram:"
     },
     "sponsors": {
-        "title": "Patrocinadores"
+        "title": "Grazas a...",
+        "sponsors": "Patrocinadores",
+        "collaborators": "Coorganizadores",
+        "soon": "Proximamente",
+        "companies": "Queres colaborar con nós? Escríbenos un correo a "
     }, 
     "footer": {
         "rights": "Todos os dereitos reservados."

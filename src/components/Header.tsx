@@ -16,6 +16,7 @@ const Header = () => {
       <nav>
         <a href="#about-me">{t('header.about')}</a>
         <a href="#inscriptions">{t('header.inscriptions')}</a>
+        <a href="#sponsors">{t('header.sponsors')}</a>
         <a href="#gallery">{t('header.gallery')}</a>
         <a href="#faq">{t('header.faq')}</a>
       </nav>
@@ -53,7 +54,7 @@ const Header = () => {
           display: flex;
           justify-content: space-around;
           gap: 1.5rem;
-          flex: 0.35;
+          flex: 0.45;
         }
 
         nav a {
