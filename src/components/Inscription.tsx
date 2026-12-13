@@ -15,7 +15,10 @@ const Inscriptions: React.FC = () => {
         <li>{t('inscriptions.rule3')}</li>
       </ol>
 
-      <button className="inscriptions-btn">{t('inscriptions.soon')}</button>
+      <button className="inscriptions-btn" onClick={
+        () => {window.open("https://forms.cloud.microsoft/e/jJkD4V8dxk", "_blank", "noopener,noreferrer")}
+        }>{t('inscriptions.inscribe-link')}
+      </button>
 
 
       <style>{`
@@ -37,10 +40,11 @@ const Inscriptions: React.FC = () => {
 
         .inscriptions-btn {
           margin-top: 1.2em;
-          width: 10em;
+          width: 9em;
           align-self: center;
-          height: 3em;  
-          font-size: 1rem;
+          font-size: 1.1rem;
+          padding: 0.8rem 0rem;
+          animation: pulse 3s infinite;
         }
       `}</style>
     </section>
